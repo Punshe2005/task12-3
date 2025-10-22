@@ -1,0 +1,82 @@
+body{
+    font-family: "Poppins", Arial, sans-serif;
+    background-color: #f8f9fa;
+    padding: 45px;
+}
+
+
+.h4{color: darkkhaki;
+font-size: 16px;
+margin: 0px 0px 5px;
+font-weight: 600;
+}
+
+.h1{color: #000000cc;
+font-size: 40px;
+margin:0px 0px 24px;
+font-weight: 600;}
+
+.img{width: 100%;  
+height: auto;
+display: block;
+
+}
+
+
+.basliq{
+margin-bottom: 25px;
+padding: 10px;
+}
+
+.text{
+    font-size: 18px;
+    line-height: 1.5;
+    max-width: 450px;
+    text-align: center;
+    align-items: flex-start;
+   justify-content: center;
+  
+}
+
+.btn{
+    color: darkkhaki;
+    font-size: 13px;
+    font-weight: 600;
+    border: 1px solid #ffe6c4;
+    padding: 4px 10px;
+    border-radius: 2px;
+    text-transform: uppercase;
+    text-decoration: none;
+    background-color: white;
+    display: inline-block;
+    margin-top: 20px;
+   justify-content: center;
+}
+
+.service-wrapper {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.service-text1, .service-text2, .service-text3 {
+  width: 100%;
+  height: auto;
+  padding: 10px;
+  border: 1px solid;
+  color: #f8f9fa;
+  justify-content: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+.service-text3{color: #4c5358;
+border-color: #f8f9fa;}
+
+.service-text3:hover{background-color:#3d424a;
+color:white;}
+
+.service-text1 { background-color: #3d424a; }
+.service-text2 { background-color: orange; }
+.service-text3 { background-color: white }
